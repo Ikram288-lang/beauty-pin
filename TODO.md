@@ -1,39 +1,21 @@
-# Lumière Next.js + Three.js Catalog Implementation TODO
+# BeautyWORLD — Luxury Dark Theme Redesign TODO
 
-## Approved Plan Steps
+## Approved Plan
 
-### 1. Setup & Config (Complete: Next.js scaffolded, deps installing)
-- [x] Scaffold Next.js app
-- [x] Install Three.js, Zustand deps
+### 1. Config & Theme
+- [x] Update tailwind.config.ts with dark luxury color palette
+- [x] Update src/app/globals.css with dark CSS variables
+- [x] Update src/app/layout.tsx metadata (BeautyWORLD title)
+- [x] Update src/store/cart.ts persist key (beautyworld-cart)
 
-### 2. Config Files
-- [ ] Create tailwind.config.ts with Lumière theme colors
-- [ ] Update src/app/globals.css with prototype styles/vars/font
-- [ ] Update src/app/layout.tsx metadata/title
+### 2. UI Components — Dark Luxury Theme
+- [ ] src/components/CatalogPage.tsx — Full redesign, BeautyWORLD branding, dark layout
+- [ ] src/components/ProductCard.tsx — Dark cards, gold accents
+- [ ] src/components/ProductModal.tsx — Dark modal, gold accents
+- [ ] src/components/CartDrawer.tsx — Dark drawer, gold checkout
+- [ ] src/app/admin/page.tsx — Dark admin, BeautyWORLD branding
 
-### 3. Types & Data
-- [ ] Create src/types/products.ts (types + data array)
+### 3. Follow-up
+- [ ] Run npm run dev to verify
+- [ ] Run npm run build to check for errors
 
-### 4. UI Components (Tailwind matching prototype design)
-- [ ] src/components/ui/ProductCard.tsx (3D Canvas, OrbitControls drag-spin, geometry per product, badge/wishlist/add)
-- [ ] src/components/ui/ProductModal.tsx (large 3D viewer, color swatches material change, details/rating/add-cart)
-- [ ] src/components/CatalogSidebar.tsx (category filter, price range, color swatches, availability)
-- [ ] src/components/CatalogToolbar.tsx (cat pills, sort select)
-- [ ] src/components/ProductGrid.tsx (responsive 3-col/2-col grid)
-- [ ] Create components/ui dir
-
-### 5. Main Page
-- [ ] Update src/app/page.tsx (Catalog layout: topbar/sidebar/main/grid/pagination, filter state)
-
-### 6. Test & Polish
-- [ ] npm run dev, test dev server
-- [ ] Implement full filter/sort/pagination logic
-- [ ] Add modal state (useState)
-- [ ] Cart: Zustand store integration
-
-### 7. Later Phases
-- Supabase DB
-- Product image textures
-- Stripe checkout
-
-Progress tracked here. Next: Config files.

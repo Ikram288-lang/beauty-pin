@@ -9,44 +9,58 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        lumiere: {
-          bg: '#f5f4f0',
-          card: '#ffffff',
-          text: '#1a1a18',
-          muted: '#6b6b67',
-          faint: '#9a9a95',
-          gold: '#c9a96e',
-          rose: '#d4748a',
-          silver: '#f0f0f0',
-          black: '#1a1a1a',
-          cream: '#e8d5a3',
-          blue: '#a0c4f0',
+        pin: {
+          red: "#e60023",
+          "red-hover": "#ad081b",
+          bg: "#f0f0f0",
+          surface: "#ffffff",
+          text: "#111111",
+          muted: "#767676",
+          faint: "#b0b0b0",
+          border: "#ebebeb",
         },
-        badge: {
-          new: '#0a0a0f',
-          sale: '#FCEBEB',
+        ebay: {
+          blue: "#3665f3",
+          "blue-hover": "#2148c0",
+          yellow: "#f5af02",
+          green: "#3a8a00",
         },
       },
       fontFamily: {
-        sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
-      },
-      borderWidth: {
-        '0.5': '0.5px',
-      },
-      fontSize: {
-        xs: ['10px'],
-        sm: ['11px'],
-        base: ['12px'],
-        lg: ['13px'],
+        sans: ["var(--font-inter)", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
       },
       borderRadius: {
-        '8': '8px',
-        '12': '12px',
-        '20': '20px',
+        DEFAULT: "8px",
+        sm: "4px",
+        md: "8px",
+        lg: "12px",
+        xl: "16px",
+        "2xl": "24px",
+        full: "9999px",
+      },
+      boxShadow: {
+        card: "0 2px 8px rgba(0,0,0,0.10), 0 0 1px rgba(0,0,0,0.04)",
+        "card-hover": "0 8px 24px rgba(0,0,0,0.16), 0 0 1px rgba(0,0,0,0.06)",
+        header: "0 1px 0 rgba(0,0,0,0.08)",
+        modal: "0 24px 80px rgba(0,0,0,0.22)",
+      },
+      animation: {
+        "fade-in": "fadeIn 0.25s ease-out both",
+        "slide-up": "slideUp 0.3s cubic-bezier(0.16,1,0.3,1) both",
+      },
+      keyframes: {
+        fadeIn: {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        slideUp: {
+          "0%": { opacity: "0", transform: "translateY(12px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
       },
     },
   },
   plugins: [],
 };
-export default config;
 
+export default config;
